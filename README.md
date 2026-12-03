@@ -209,7 +209,7 @@ I need Python **3.10 or 3.11**, about **5 GB** free (venv + first OWL-ViT downlo
 ### Windows (PowerShell)
 
 ```powershell
-git clone YOUR_PRIVATE_REPOSITORY_URL
+git clone https://github.com/RiteshKushwaha01/AI-Vision-Data-Auditor
 cd ai-vision-data-auditor
 
 python -m venv venv
@@ -229,7 +229,7 @@ pip install -r requirements.txt
 ### macOS / Linux
 
 ```bash
-git clone YOUR_PRIVATE_REPOSITORY_URL
+git clone https://github.com/RiteshKushwaha01/AI-Vision-Data-Auditor
 cd ai-vision-data-auditor
 python3 -m venv venv
 source venv/bin/activate
